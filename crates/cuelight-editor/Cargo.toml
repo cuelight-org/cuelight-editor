@@ -19,7 +19,7 @@ serde_json.workspace = true
 # The stage draws with the engine's renderer. Both must be the wgpu iced
 # draws with (30 today); cargo unifies them, and a mismatch fails the
 # build rather than the picture.
-vello = "0.11"
+vello = "0.12"
 wgpu = { version = "30", default-features = false }
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]

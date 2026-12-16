@@ -14,7 +14,7 @@ cuelight.workspace = true
 cuelight-core.workspace = true
 iced.workspace = true
 log.workspace = true
-rfd = "0.17"
+rfd = "0.18"
 serde_json.workspace = true
 # The stage draws with the engine's renderer. Both must be the wgpu iced
 # draws with (30 today); cargo unifies them, and a mismatch fails the
